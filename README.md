@@ -4,7 +4,7 @@
 
 ## Descargar para Android
 
-**[Bajar Taquero-Yucateco.apk](https://github.com/Asahel-Pech20/Taquero-Yucateco-/releases/latest/download/Taquero-Yucateco.apk)** (172 MB)
+**[Bajar Taquero-Yucateco.apk](https://github.com/Asahel-Pech20/Taquero-Yucateco-/releases/latest/download/Taquero-Yucateco.apk)** (180 MB)
 
 1. Abre el enlace desde tu celular y baja el archivo.
 2. Ábrelo. Android te va a pedir permiso para instalar apps de tu navegador, porque no viene de la Play Store.
